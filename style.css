@@ -62,12 +62,14 @@ main{
 
 article{
     text-align: center;
-    background:var(--secondary-color);
-    border:var(--border);
-    border-radius:var(--border-radius-card);
+    background: var(--secondary-color);
+    border: var(--border);
+    border-radius: var(--border-radius-card);
+    padding: var(--spacing-xs);
 }
 
 article p{
+
     font-size:var(--text-size-xs);
 }
 
@@ -77,7 +79,10 @@ footer{
     justify-content: flex-end;
     width: 100%;
     height: auto;
+    margin-top: auto;
     gap: 2rem;
+    padding-inline: var(--page-padding-w);
+    padding-block: var(--spacing-sm);
 }
 
 footer a {
