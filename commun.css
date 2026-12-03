@@ -15,6 +15,7 @@
    --border-color:#1D7FD1;
    --light-color:#2EC4F1;
    --text-color:#EAF8FF;
+   --text-light-color:#5A8AAA;
    --accent-color:#FFB703;
    /*FONT*/
    --primary-font:'inter', sans-serif;
@@ -40,6 +41,11 @@
    --spacing-md:1.5rem;
    --spacing-lg:3rem;
    --spacing-xl:6rem;
+   /*PADDING*/
+   --page-padding-h: 5vh;
+   --page-padding-w: 5vw;
+   --link-padding-h: 0.4rem;
+   --link-padding-w: 0.75rem;
    /*LAYOUT*/
    --navbar-height:4.375rem;
    --container-max-width:1200px;
@@ -48,17 +54,19 @@
    --easing:ease;
    --border: 1px solid var(--border-color);
    --border-radius:0.5rem;
+   --border-radius-link:0.625rem;
+   --border-radius-card:0.625rem;
    --box-shadow: 0 4px 20px 0 rgba(0,0,0,0.3);
 }
 
 body{
-   min-width:100vh;
+   min-height:100vh;
    color:var(--text-color);
    background-color:var(--primary-color);
    font-family:var(--primary-font);
-   font-size: var(--font-size-md);
-   font-weight: var(--font-weight-normal);
-   line-height: var(--line-height-basic);
+   font-size: var(--text-size-md);
+   font-weight: var(--text-weight-normal);
+   line-height: var(--line-height-base);
    touch-action:manipulation;
    overflow-x: hidden;
 }
@@ -80,7 +88,7 @@ h1, h2, h3, h4, h5, h6{
 input, button, textarea, select{
    cursor:pointer;
    color:var(--text-color);
-   font-family: var(--font-primary);
+   font-family: var(--primary-font);
    font-size:inherit;
 }
 
@@ -95,11 +103,13 @@ a{
    color: var(--text-color);
    transition:
       color var(--duration) var(--easing),
-      opacity var(--duration) var(--easing);
+      opacity var(--duration) var(--easing),
+      border-color var(--duration) var(--easing);
 }
 
 a:hover{
-   color:var(--light-color);
+   color: var(--light-color);
+   border-color: var(--light-color);
 }
 
 :focus-visible{
