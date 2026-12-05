@@ -13,7 +13,7 @@
    --primary-color:#02060D;
    --secondary-color:#0B2545;
    --border-color:#1D7FD1;
-   --light-color:#2EC4F1;
+   --light-color:rgb(46, 196, 241);
    --text-color:#EAF8FF;
    --text-light-color:#5A8AAA;
    --accent-color:#FFB703;
@@ -44,7 +44,7 @@
    /*PADDING*/
    --page-padding-h: 5vh;
    --page-padding-w: 5vw;
-   --link-padding-h: 0.4rem;
+   --link-padding-h: 0.75rem;
    --link-padding-w: 0.75rem;
    /*LAYOUT*/
    --navbar-height:4.375rem;
@@ -57,6 +57,7 @@
    --border-radius-link:0.625rem;
    --border-radius-card:0.625rem;
    --box-shadow: 0 4px 20px 0 rgba(0,0,0,0.3);
+   --box-shadow-link: 0 2px 2px 0 color-mix(in srgb, var(--light-color) 30%, transparent);
 }
 
 body{
@@ -71,7 +72,7 @@ body{
    overflow-x: hidden;
 }
 
-img{
+img, svg{
    display:block;
    max-width:100%;
    height:auto;
@@ -110,6 +111,38 @@ a{
 a:hover{
    color: var(--light-color);
    border-color: var(--light-color);
+}
+
+/*INFOBULLE*/
+
+.tooltip{
+   position:relative;
+}
+
+.tooltip::after{
+   opacity:0;
+   content: attr(data-label);
+   position:absolute;
+   bottom: calc(100% + var(--spacing-xs));
+   left:50%;
+   transform: translateX(-50%);
+   padding: var(--link-padding-h) var(--link-padding-w);
+   background-color: var(--secondary-color);
+   border: var(--border);
+   border-radius: var(--border-radius-link);
+   color: var(--text-color);
+   font-size: var(--text-size-xs);
+   white-space:nowrap;
+   box-shadow: var(--box-shadow-link);
+   pointer-events:none;
+   transition:
+      opacity var(--duration) var(--easing);
+      
+}
+
+.tooltip:hover::after,
+.tooltip:focus-visible::after{
+   opacity:1;
 }
 
 :focus-visible{
