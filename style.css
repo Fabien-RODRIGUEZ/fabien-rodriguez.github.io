@@ -1,7 +1,6 @@
 body{
     display: flex;
     flex-direction:column;
-    
 }
 
 .job-title{
@@ -34,7 +33,9 @@ main{
     flex-direction: column;
     align-items: center;
     gap: 2vh;
+    padding-inline: var(--page-padding-w);
 }
+
 .sub-title{
     font-family: var(--primary-font);
     font-size: var(--text-size-xs);
@@ -57,7 +58,6 @@ main{
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, auto);
     gap: 2rem;
-    background: none;
 }
 
 article{
@@ -69,18 +69,15 @@ article{
 }
 
 article p{
-
     font-size:var(--text-size-xs);
 }
 
 footer{
     display: flex;
-    align-items: flex-end;
     justify-content: flex-end;
     width: 100%;
-    height: auto;
     margin-top: auto;
-    gap: 2rem;
+    gap: 1rem;
     padding-inline: var(--page-padding-w);
     padding-block: var(--spacing-sm);
 }
@@ -91,7 +88,3 @@ footer a {
     border-radius: var(--border-radius-link);
     padding: var(--link-padding-h) var(--link-padding-w);
 }
-
-
-
-
