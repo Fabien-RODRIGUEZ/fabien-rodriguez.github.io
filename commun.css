@@ -9,7 +9,7 @@
 }
 
 :root{
-   /*COLOR*/
+   /*COLOR draft*/
    --primary-color:#02060D;
    --secondary-color:#0B2545;
    --border-color:#1D7FD1;
@@ -58,6 +58,17 @@
    --border-radius-card:0.625rem;
    --box-shadow: 0 4px 20px 0 rgba(0,0,0,0.3);
    --box-shadow-link: 0 2px 2px 0 color-mix(in srgb, var(--light-color) 30%, transparent);
+}
+
+:root[data-theme="day"]{
+   /*COLOR draft*/
+   --primary-color:#FBF6F1;
+   --secondary-color:#F5EDE0;
+   --border-color:#D4956A;
+   --light-color:#B07840;
+   --text-color:#1A1612;
+   --text-light-color:#7A5C40;
+   --accent-color:#C8894A;
 }
 
 body{
@@ -137,7 +148,6 @@ a:hover{
    pointer-events:none;
    transition:
       opacity var(--duration) var(--easing);
-      
 }
 
 .tooltip:hover::after,
