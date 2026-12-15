@@ -71,6 +71,14 @@
    --accent-color:#C8894A;
 }
 
+:root[data-theme="day"] .day-icon{
+   display:none;
+}
+
+:root[data-theme="night"] .night-icon{
+   display:none;
+}
+
 body{
    min-height:100vh;
    color:var(--text-color);
