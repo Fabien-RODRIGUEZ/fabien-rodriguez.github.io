@@ -104,29 +104,15 @@ svg {
     height: auto;
 }
 
-p,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+p, h1, h2, h3, h4, h5, h6 {
     overflow-wrap: break-word;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h1, h2, h3, h4, h5, h6 {
     line-height: var(--line-height-tight);
 }
 
-input,
-button,
-textarea,
-select {
+input, button, textarea, select {
     cursor: pointer;
     color: var(--text-color);
     font-family: var(--primary-font);
@@ -178,8 +164,7 @@ a:hover {
     transition: opacity var(--duration) var(--easing);
 }
 
-.tooltip:hover::after,
-.tooltip:focus-visible::after {
+.tooltip:hover::after, .tooltip:focus-visible::after {
     opacity: 1;
 }
 
