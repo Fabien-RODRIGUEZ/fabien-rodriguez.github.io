@@ -4,10 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <title>Portfolio</title>
+    <script>
+        if (localStorage.getItem("memoryTheme") === "day") {
+            document.documentElement.setAttribute("data-theme", "day");
+        }
+    </script>
     <link rel="stylesheet" href="commun.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home-style.css">
     <link rel="icon" href="favicon.ico">
-    <script src="script.js" defer></script>
+    <script src="commun-script.js" defer></script>
+    <script src="home-script.js" defer></script>
 </head>
     <body>
         <header>
